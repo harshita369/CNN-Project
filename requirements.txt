@@ -1,0 +1,4 @@
+tensorflow[and-cuda]
+numpy
+matplotlib==3.7.1
+scikit-learn
